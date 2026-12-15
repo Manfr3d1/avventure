@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- fuori da Google, come le altre pagine del sito -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#04100d">
+  <title>Il mio 2026 in viaggio da coordinatore</title>
+  <style>
+    * { box-sizing: border-box }
+    html, body { margin: 0; background: #04100d; color: #fffbed }
+    main { min-height: 100vh; min-height: 100svh; display: grid; place-items: center }
+    video {
+      display: block;
+      width: min(100%, 56.25vh, 720px);
+      width: min(100%, 56.25svh, 720px);
+      height: auto;
+      aspect-ratio: 9 / 16;
+      object-fit: contain;
+      background: #04100d;
+    }
+    video:focus-visible { outline: 3px solid #dbff40; outline-offset: -3px }
+  </style>
+</head>
+<body>
+  <main>
+    <video controls playsinline preload="none" width="720" height="1280"
+           aria-label="Il mio 2026 in viaggio da coordinatore, con la musica di Right Round"
+           poster="copertina-reel-2026.jpg" src="wrapped-2026.mp4">
+      <a href="wrapped-2026.mp4">Guarda il video dei viaggi del 2026</a>
+    </video>
+  </main>
+</body>
+</html>
